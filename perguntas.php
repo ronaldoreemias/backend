@@ -1,5 +1,5 @@
 <?php
-header("Access-Control-Allow-Origin: https://front-weld-six.vercel.app/");
+header("Access-Control-Allow-Origin: https://front-weld-six.vercel.app");
 $pdo = new PDO("sqlite:forum.db");
 
 $usuario_id = $_POST["usuario_id"] ?? "";
